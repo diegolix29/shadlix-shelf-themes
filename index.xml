@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shelfThemes>
+  <theme name="Aurora Night" author="Shadlix" version="1"
+         description="Aurora ribbons over a starry sky"
+         preview="previews/aurora-night.png" url="themes/aurora-night.zip"/>
+  <theme name="Synthwave" author="Shadlix" version="1"
+         description="Retro sun over a neon grid"
+         preview="previews/synthwave.png" url="themes/synthwave.zip"/>
+  <theme name="Plasma Dream" author="Shadlix" version="1"
+         description="Slow colour plasma"
+         preview="previews/plasma-dream.png" url="themes/plasma-dream.zip"/>
+  <theme name="Deep Space" author="Shadlix" version="1"
+         description="Stars drifting toward you"
+         preview="previews/deep-space.png" url="themes/deep-space.zip"/>
+  <theme name="Game Art Ripple" author="Shadlix" version="1"
+         description="The selected game's art with a soft ripple"
+         preview="previews/game-art-ripple.png" url="themes/game-art-ripple.zip"/>
+</shelfThemes>
